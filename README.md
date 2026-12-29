@@ -28,7 +28,7 @@ Ainda estou explorando áreas da tecnologia e, até agora, me interesso mais por
   <img src="https://img.shields.io/badge/Java-722D3B?style=for-the-badge&logo=openjdk&logoColor=white">
   <img src="https://img.shields.io/badge/PHP-722D3B?style=for-the-badge&logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/Dart-722D3B?style=for-the-badge&logo=dart&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-722D3B?style=for-the-badge&logo=sql&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-722D3B?style=for-the-badge&logo=mysql&logoColor=white">
 </p>
 
 **02. Frameworks e desenvolvimento**
@@ -73,3 +73,32 @@ Sistema para controle de aplicações, produtos e custos por talhão, pensado pa
 
 🔗 **Repositório:** [github.com/MClaraFr/Margeo](https://github.com/MClaraFr/Margeo)
 
+<details>
+<summary><strong>⌕ Visão técnica</strong></summary>
+
+O repositório reúne duas aplicações:
+
+- **`apps/api`:** API em Laravel, com autenticação via Sanctum e separação em Requests, Services e Controllers.
+- **`apps/mobile`:** app em Flutter, organizado em camadas (core, models, services, screens e widgets) e navegação com go_router.
+
+O banco de dados central guarda talhões, produtos e aplicações. O preço do produto é salvo no momento da aplicação, para que mudanças futuras de preço não alterem o custo histórico.
+
+</details>
+
+---
+
+## ✧ Estudando atualmente
+
+- Arquitetura de software
+- Desenvolvimento de APIs
+- Modelagem de banco de dados
+- Desenvolvimento mobile
+- UX/UI e prototipagem
+
+---
+
+<p align="center">
+  <em>Projetado com intenção. Construído com curiosidade.</em>
+  <br><br>
+  <strong>MC · Maria Clara</strong>
+</p>
