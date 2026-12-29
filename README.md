@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/MClaraFr">
-    <img src="./assets/margeo-app.png" width="320" alt="Tela do aplicativo Margeo">
+    <img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=flat-square&logo=github&logoColor=white">
   </a>
 </p>
 
@@ -54,6 +54,10 @@ Ainda estou explorando áreas da tecnologia e, até agora, me interesso mais por
 ### 🌾 Margeo
 
 **Sistema de gestão agrícola** · Projeto de TCC · em desenvolvimento
+
+<p align="center">
+  <img src="./assets/margeo-app.png" width="320" alt="Tela do aplicativo Margeo">
+</p>
 
 Sistema para controle de aplicações, produtos e custos por talhão, pensado para reduzir o esforço de registro no dia a dia do produtor.
 
