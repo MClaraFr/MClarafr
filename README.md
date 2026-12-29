@@ -1,31 +1,28 @@
-
 <p align="center">
-  <img src="./assets/banner-maria-clara.png" width="100%" alt="Maria Clara">
+  <img src="./assets/banner-maria-clara.png" width="100%" alt="Maria Clara: where logic meets creativity">
 </p>
 
 <p align="center">
-  <em>Where logic meets creativity.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/MClarafr">
-    <img src="https://img.shields.io/badge/GitHub-MClarafr-722D3B?style=flat-square&logo=github&logoColor=white">
+  <a href="https://github.com/MClaraFr">
+    <img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=flat-square&logo=github&logoColor=white">
   </a>
 </p>
 
 ---
 
-## ✦ About me
+## ✦ Sobre mim
 
-Estudante de Análise e Desenvolvimento de Sistemas, interessada em desenvolvimento de software, banco de dados e arquitetura de sistemas.
+Estudante de Análise e Desenvolvimento de Sistemas na UniGuairacá, em Guarapuava (PR).
 
-Gosto de unir pensamento lógico e criatividade para transformar ideias em soluções, explorando tanto a construção de sistemas quanto a experiência de quem os utiliza.
+Estou desenvolvendo o Margeo, meu projeto de TCC: um sistema de gestão agrícola para controlar custos por talhão, com API em Laravel e app em Flutter.
+
+Ainda estou explorando áreas da tecnologia e, até agora, me interesso mais por banco de dados, segurança e prototipagem de interfaces.
 
 ---
 
-## ⌘ Tech stack
+## ⌘ Tecnologias
 
-**01. Languages**
+**01. Linguagens**
 
 <p>
   <img src="https://img.shields.io/badge/Java-722D3B?style=for-the-badge&logo=openjdk&logoColor=white">
@@ -34,7 +31,7 @@ Gosto de unir pensamento lógico e criatividade para transformar ideias em solu�
   <img src="https://img.shields.io/badge/SQL-722D3B?style=for-the-badge&logo=postgresql&logoColor=white">
 </p>
 
-**02. Frameworks & development**
+**02. Frameworks e desenvolvimento**
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-19263D?style=for-the-badge&logo=laravel&logoColor=white">
@@ -42,7 +39,7 @@ Gosto de unir pensamento lógico e criatividade para transformar ideias em solu�
   <img src="https://img.shields.io/badge/Docker-19263D?style=for-the-badge&logo=docker&logoColor=white">
 </p>
 
-**03. Tools & design**
+**03. Ferramentas e design**
 
 <p>
   <img src="https://img.shields.io/badge/Git-E9DDC9?style=for-the-badge&logo=git&logoColor=393238">
@@ -52,56 +49,29 @@ Gosto de unir pensamento lógico e criatividade para transformar ideias em solu�
 
 ---
 
-## ◈ Featured project
+## ◈ Projeto em destaque
 
 ### 🌾 Margeo
 
-**Agricultural management system**
+**Sistema de gestão agrícola** · Projeto de TCC · em desenvolvimento
 
-PWA desenvolvida para auxiliar no gerenciamento de atividades agrícolas, centralizando informações e facilitando o acompanhamento dos custos por área.
+Sistema para controle de aplicações, produtos e custos por talhão, pensado para reduzir o esforço de registro no dia a dia do produtor.
 
-**Core features**
+**Já funciona**
+- Login com autenticação por token (Laravel Sanctum)
 - Gerenciamento de talhões
 - Cadastro e controle de produtos
-- Registro e histórico de aplicações
-- Controle de consumo e custos agrícolas
+- Registro de aplicações, com produtos, dose por hectare e preço da época
 
-**Project stack**
+**Próximas etapas**
+- Indicadores de custo por hectare e margem por talhão
+- Comparativo entre safras
 
-`Flutter` `Laravel` `SQL` `Docker`
+**Stack do projeto**
+
+`Flutter` `Dart` `Laravel` `PHP` `MySQL` `Docker`
+
+🔗 **Repositório:** [github.com/MClaraFr/Margeo](https://github.com/MClaraFr/Margeo)
 
 <details>
-<summary><strong>⌕ Technical overview</strong></summary>
-
-O Margeo reúne uma aplicação Flutter, uma API desenvolvida com Laravel e um banco de dados para centralizar os registros agrícolas.
-
-O sistema utiliza regras de negócio para processar informações de aplicações e calcular custos por área.
-
-</details>
-
----
-
-## ◉ GitHub analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MClarafr&show_icons=true&hide_border=true&bg_color=F7F3EB&title_color=722D3B&text_color=19263D&icon_color=722D3B" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MClarafr&layout=compact&hide_border=true&bg_color=F7F3EB&title_color=722D3B&text_color=19263D" height="165">
-</p>
-
----
-
-## ✧ Currently exploring
-
-- Software architecture
-- API development
-- Database modeling
-- Mobile development
-- UX/UI and prototyping
-
----
-
-<p align="center">
-  <em>Designed with intention. Built with curiosity.</em>
-  <br><br>
-  <strong>MC · Maria Clara</strong>
-</p>
+<summary><strong>⌕ Visão
