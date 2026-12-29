@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/MClaraFr">
-    <img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=flat-square&logo=github&logoColor=white">
+    <img src="./assets/margeo-app.png" width="320" alt="Tela do aplicativo Margeo">
   </a>
 </p>
 
