@@ -56,7 +56,7 @@ Ainda estou explorando áreas da tecnologia e, até agora, me interesso mais por
 **Sistema de gestão agrícola** · Projeto de TCC · em desenvolvimento
 
 <p align="center">
-  <img src="./assets/margeo-app.png" width="320" alt="Tela do aplicativo Margeo">
+  <img src="./assets/MARGEO.png" width="320" alt="Tela do aplicativo Margeo">
 </p>
 
 Sistema para controle de aplicações, produtos e custos por talhão, pensado para reduzir o esforço de registro no dia a dia do produtor.
