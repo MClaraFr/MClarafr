@@ -28,7 +28,7 @@ Ainda estou explorando áreas da tecnologia e, até agora, me interesso mais por
   <img src="https://img.shields.io/badge/Java-722D3B?style=for-the-badge&logo=openjdk&logoColor=white">
   <img src="https://img.shields.io/badge/PHP-722D3B?style=for-the-badge&logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/Dart-722D3B?style=for-the-badge&logo=dart&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-722D3B?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-722D3B?style=for-the-badge&logo=sql&logoColor=white">
 </p>
 
 **02. Frameworks e desenvolvimento**
