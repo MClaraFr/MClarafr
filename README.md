@@ -73,5 +73,3 @@ Sistema para controle de aplicações, produtos e custos por talhão, pensado pa
 
 🔗 **Repositório:** [github.com/MClaraFr/Margeo](https://github.com/MClaraFr/Margeo)
 
-<details>
-<summary><strong>⌕ Visão
