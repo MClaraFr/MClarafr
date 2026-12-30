@@ -1,11 +1,8 @@
 <p align="center">
-  <a href="https://github.com/MClaraFr">
-    <img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=flat-square&logo=github&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/mariaclaraferreira-ti">
-    <img src="https://img.shields.io/badge/LinkedIn-Maria%20Clara%20Ferreira-19263D?style=flat-square">
-  </a>
-</p><p align="center">
+  <img src="./assets/banner-maria-clara.png" width="100%" alt="Maria Clara: where logic meets creativity">
+</p>
+
+<p align="center">
   <a href="https://github.com/MClaraFr">
     <img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=for-the-badge&logo=github&logoColor=white">
   </a>
