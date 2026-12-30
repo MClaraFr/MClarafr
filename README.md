@@ -3,13 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MClaraFr">
-    <img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=for-the-badge&logo=github&logoColor=white">
-  </a>
+  <a href="https://github.com/MClaraFr"><img src="https://img.shields.io/badge/GitHub-MClaraFr-722D3B?style=for-the-badge&logo=github&logoColor=white"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mariaclaraferreira-ti">
-    <img src="https://img.shields.io/badge/LinkedIn-Maria%20Clara%20Ferreira-19263D?style=for-the-badge">
-  </a>
+  <a href="https://www.linkedin.com/in/mariaclaraferreira-ti"><img src="https://img.shields.io/badge/LinkedIn-Maria%20Clara%20Ferreira-19263D?style=for-the-badge"></a>
 </p>
 
 ---
